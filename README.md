@@ -1,17 +1,23 @@
 # Divya Barnawal — Web Development Portfolio
 
-A responsive personal portfolio built with HTML, CSS and JavaScript.
+A simple personal portfolio website built using HTML, CSS, and JavaScript.
+
+## Live Website
+
+[View Portfolio](https://divyabarnawal.github.io/divya-web-development/)
 
 ## Files
-- `index.html` — page structure and content
-- `style.css` — dark navy/purple visual theme, layout and responsive design
-- `script.js` — mobile navigation, active-section navigation and dynamic footer year
 
-## Run locally
-Open `index.html` directly in a browser, or use VS Code Live Server.
+* `index.html` — website structure and content
+* `style.css` — styling and responsive layout
+* `script.js` — navigation and basic functionality
 
-## Training entry
-3Skill — Web Development Training / Internship
-May 2026 – July 2026
+## Technologies
 
-The entry is intentionally described as structured training with live instructor-led sessions, guided learning and practical exercises, primarily focused on frontend web development.
+* HTML
+* CSS
+* JavaScript
+
+## Run Locally
+
+Open `index.html` in a web browser, or use VS Code Live Server.
